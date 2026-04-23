@@ -23,9 +23,13 @@ OctoAcme follows a **lifecycle-based approach** to project management spanning f
 - **[Project Planning](./octoacme-project-planning.md)** — Turn approved initiatives into actionable plans and backlogs
 - **[Execution & Tracking](./octoacme-execution-and-tracking.md)** — Manage day-to-day execution, team rhythm, and progress tracking
 - **[Risk Management & Communication](./octoacme-risks-and-communication.md)** — Identify, manage, and communicate risks and dependencies
+- **[Risk Register Template](./octoacme-risk-register-template.md)** — Template for tracking project risks
+- **[Stakeholder Communication Plan Template](./octoacme-stakeholder-communication-plan-template.md)** — Template for planning stakeholder communications
+- **[Project Board Setup Guide](./octoacme-project-board-setup-guide.md)** — Guide for setting up project tracking boards
 - **[Release & Deployment Guide](./octoacme-release-and-deployment.md)** — Standardize feature releases and reduce deployment risk
 - **[Retrospective & Continuous Improvement](./octoacme-retrospective-and-continuous-improvement.md)** — Capture learnings and drive iterative improvements
 - **[Roles and Personas](./octoacme-roles-and-personas.md)** — Detailed descriptions of key roles and responsibilities
+- **[Master Project Lifecycle Checklist](./octoacme-master-project-lifecycle-checklist.md)** — Comprehensive checklist for all project phases
 
 ## Quick Start for New Team Members
 
